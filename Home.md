@@ -7,3 +7,8 @@ Welcome to the panama wiki!
 [Information about Mortgages](https://bestplacesintheworldtoretire.com/questions-and-answers/1529-what-are-the-home-mortgages-like-in-panama-how-long-are-home-mortgage-terms-and-how-much-down-payment-is-required?fbclid=IwAR0X6kQ4u4f7f1Ge4tNIcJsI5njtvGdLADgDTnh4fV7KnL_62qTt7I0OYDs)
 
 Highly recommended if you're considering relocation: [Jackie Lange's](https://www.facebook.com/JackieLangePty) [Panama Relocation Tour](https://www.facebook.com/panamarelocationtours/).
+
+# Other Travel related links
+
+* [Take the perfect road trip at the bottom of the world](https://www.nationalgeographic.com/travel/destinations/south-america/chile/how-to-take-the-perfect-patagonia-road-trip-carretera-austral/)
+* [How to Have the Perfect Honeymoon in Greece](https://www.travelandleisure.com/trip-ideas/honeymoon-destinations/honeymoon-in-greece)
