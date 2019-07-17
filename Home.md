@@ -8,8 +8,9 @@ Welcome to the panama wiki!
 
 Highly recommended if you're considering relocation: [Jackie Lange's](https://www.facebook.com/JackieLangePty) [Panama Relocation Tour](https://www.facebook.com/panamarelocationtours/).
 
+[This site has some nice properties for sale in Bocas del Toro](https://www.panamabocasproperty.com/). They also offer a [discovery tour](https://www.panamabocasproperty.com/free-lodging-discovery-tour)
+
 # Other Travel related links
 
 * [Take the perfect road trip at the bottom of the world](https://www.nationalgeographic.com/travel/destinations/south-america/chile/how-to-take-the-perfect-patagonia-road-trip-carretera-austral/)
 * [How to Have the Perfect Honeymoon in Greece](https://www.travelandleisure.com/trip-ideas/honeymoon-destinations/honeymoon-in-greece)
-* [This site has some nice properties for sale in Bocas del Toro](https://www.panamabocasproperty.com/)
