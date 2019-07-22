@@ -12,6 +12,8 @@ Highly recommended if you're considering relocation: [Jackie Lange's](https://ww
 
 [Will My Phone Work](https://willmyphonework.net/)
 
+[Is Panama Safe? Know About Crime & Drugs Before You Go](https://www.worldnomads.com/travel-safety/central-america/panama/crime-and-drugs-panama) - This article may be dated
+
 # Other Travel related links
 
 * [Take the perfect road trip at the bottom of the world](https://www.nationalgeographic.com/travel/destinations/south-america/chile/how-to-take-the-perfect-patagonia-road-trip-carretera-austral/)
