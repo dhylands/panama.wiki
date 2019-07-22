@@ -10,6 +10,8 @@ Highly recommended if you're considering relocation: [Jackie Lange's](https://ww
 
 [This site has some nice properties for sale in Bocas del Toro](https://www.panamabocasproperty.com/). They also offer a [discovery tour](https://www.panamabocasproperty.com/free-lodging-discovery-tour)
 
+[Will My Phone Work](https://willmyphonework.net/)
+
 # Other Travel related links
 
 * [Take the perfect road trip at the bottom of the world](https://www.nationalgeographic.com/travel/destinations/south-america/chile/how-to-take-the-perfect-patagonia-road-trip-carretera-austral/)
