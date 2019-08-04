@@ -14,6 +14,8 @@ Highly recommended if you're considering relocation: [Jackie Lange's](https://ww
 
 [Is Panama Safe? Know About Crime & Drugs Before You Go](https://www.worldnomads.com/travel-safety/central-america/panama/crime-and-drugs-panama) - This article may be dated
 
+[How to Be Polite to the Local Panamanian People](https://www.retireinpanamatours.com/post/how-to-be-polite-to-the-local-panamanian-people)
+
 # Other Travel related links
 
 * [Take the perfect road trip at the bottom of the world](https://www.nationalgeographic.com/travel/destinations/south-america/chile/how-to-take-the-perfect-patagonia-road-trip-carretera-austral/)
