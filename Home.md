@@ -4,6 +4,8 @@ Welcome to the panama wiki!
 
 [Moving to Panama](http://www.embassyofpanama.ca/images/movetopanama.pdf)
 
+Getting to Panama via [COPA Airlines](https://www.copaair.com/en/web/ca)
+
 [Scuba Diving in Panama](http://diveadvisor.com/panama)
 
 [Information about Mortgages](https://bestplacesintheworldtoretire.com/questions-and-answers/1529-what-are-the-home-mortgages-like-in-panama-how-long-are-home-mortgage-terms-and-how-much-down-payment-is-required?fbclid=IwAR0X6kQ4u4f7f1Ge4tNIcJsI5njtvGdLADgDTnh4fV7KnL_62qTt7I0OYDs)
