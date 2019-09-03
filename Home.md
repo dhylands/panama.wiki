@@ -8,6 +8,8 @@ Getting to Panama via [COPA Airlines](https://www.copaair.com/en/web/ca)
 
 [Scuba Diving in Panama](http://diveadvisor.com/panama)
 
+[Guide to Scuba Diving Panama](https://artofscubadiving.com/scuba-diving-panama/)
+
 [Information about Mortgages](https://bestplacesintheworldtoretire.com/questions-and-answers/1529-what-are-the-home-mortgages-like-in-panama-how-long-are-home-mortgage-terms-and-how-much-down-payment-is-required?fbclid=IwAR0X6kQ4u4f7f1Ge4tNIcJsI5njtvGdLADgDTnh4fV7KnL_62qTt7I0OYDs)
 
 Highly recommended if you're considering relocation: [Jackie Lange's](https://www.facebook.com/JackieLangePty) [Panama Relocation Tour](https://www.facebook.com/panamarelocationtours/).
