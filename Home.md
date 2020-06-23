@@ -3,6 +3,7 @@ Welcome to the panama wiki!
 [Living in Panama: the pluses and minuses.](http://www.yourpanama.com/living-in-panama.html) - A really web site with tons of information about living in Panama and related topics.
 
 [Moving to Panama](http://www.embassyofpanama.ca/images/movetopanama.pdf)
+[Learn How to Move to Panama and Live for Less in Paradise](https://panamarelocationtours.com/guide)
 
 Getting to Panama via [COPA Airlines](https://www.copaair.com/en/web/ca)
 
